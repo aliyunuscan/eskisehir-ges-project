@@ -1,0 +1,20 @@
+# Sanal ortam ve Python önbelleği
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Gizli anahtarlar ve yerel ayarlar
+.env
+.streamlit/secrets.toml
+
+# Editör ve işletim sistemi dosyaları
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Büyük ara çıktılar (raw veriyi GitHub'da tutmak istemezsen başındaki # işaretini kaldır)
+# data/raw/*.csv
+# data/raw/*.parquet
+# models/*.joblib
