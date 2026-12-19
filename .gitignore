@@ -18,3 +18,13 @@ Thumbs.db
 # data/raw/*.csv
 # data/raw/*.parquet
 # models/*.joblib
+
+# Veri dosyalari (yerel script'lerle uretilir, repoda tutulmaz)
+*.csv
+*.parquet
+
+# Ileride elle girecegin HOMER ozet tablosunu GitHub'da tutmak istersen basindaki # isaretini kaldir:
+# !data/homer_benchmark/*.csv
+
+# Egitilmis model ve SHAP onbellek dosyalari (yerel script ile uretilir)
+*.joblib

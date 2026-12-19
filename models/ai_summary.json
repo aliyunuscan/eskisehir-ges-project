@@ -1,0 +1,21 @@
+{
+  "train_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "val_year": 2024,
+  "test_year": 2025,
+  "n_train": 66329,
+  "n_val": 22164,
+  "n_test": 22110,
+  "picp_80_pct": 73.0,
+  "mean_band_width_ac_mw": 0.1163,
+  "pinball_loss_kt": {
+    "p10": 0.01626,
+    "p50": 0.03096,
+    "p90": 0.01207
+  },
+  "lgbm_best_iter_p50": 932,
+  "xgb_best_iter": 208
+}
